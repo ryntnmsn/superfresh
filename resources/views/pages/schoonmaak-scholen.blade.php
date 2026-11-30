@@ -7,7 +7,7 @@
 
 @section('content')
     <main class="flex-1" aria-label="{{ __('Schoonmaak voor scholen') }}">
-        <section class="relative isolate overflow-hidden bg-[#E5F5EB] bg-cover bg-center" style="background-image: url('{{ asset('images/superfresh-school-cleaning.jpg') }}')">
+        <section class="relative isolate overflow-hidden bg-[#E5F5EB] bg-cover bg-center" style="background-image: url('{{ asset('images/superfresh-school-service1.jpg') }}')">
             <div class="mx-auto max-w-7xl px-6 py-20 sm:py-24 lg:px-8 lg:py-32">
                 <div class="max-w-3xl">
                     <p class="font-subheading text-sm uppercase tracking-[0.16em] text-brand/75">{{ __('Schoonmaak voor scholen') }}</p>
@@ -57,7 +57,7 @@
                         <p>{{ __('Daarnaast maken we afspraken over de schoonmaaktijden, schoolvakanties en de contactpersoon binnen uw organisatie. Heeft uw school specifieke aandachtspunten? Geef die vooraf door, zodat we ze kunnen meenemen in de offerte.') }}</p>
                     </div>
                 </div>
-                <img src="{{ asset('images/superfresh-school-schedule.jpg') }}" alt="{{ __('Een klaslokaal in een schoolgebouw') }}" class="aspect-[4/3] w-full rounded-xl object-cover shadow-sm">
+                <img src="{{ asset('images/superfresh-school-service1.jpg') }}" alt="{{ __('Een klaslokaal in een schoolgebouw') }}" class="aspect-[4/3] w-full rounded-xl object-cover shadow-sm">
             </div>
         </section>
 
